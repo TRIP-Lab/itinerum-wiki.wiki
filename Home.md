@@ -29,4 +29,6 @@ It is recommended to create a single shared virtualenv for the Itinerum APIs wit
    (itapi) $ python manage.py db migrate
    (itapi) $ python manage.py db upgrade
    ```
-   This repository can then be pulled to the database managing servers for updating remote databases.
+4. In order to create a survey, a new active survey token must be generated through the [admin interface](https://gitlab.com/itinerum/itinerum-admin). A new survey can be created at the hidden URL: [http://\<development-ip-or-localhost>:8080/new](http://\<development-ip-or-localhost>:8080/new). An active survey token and unique email is necessary for each new survey.
+
+   Once the token has been generated, a survey can be configured through a combination of [itinerum-dashboard](https://github.com/TRIP-Lab/itinerum-dashboard) (front-end) and the [itinerum-dashboard-api](https://github.com/TRIP-Lab/itinerum-dashboard-api) (backend). After a survey has been setup, mobile users can participate by directing requests to the [itinerum-mobile-api](https://github.com/TRIP-Lab/itinerum-mobile-api).
