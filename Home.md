@@ -12,7 +12,11 @@ It is recommended to create a single shared virtualenv for the Itinerum APIs wit
 1. https://github.com/TRIP-Lab/itinerum-dashboard
 
 ### Setup
-1. Create the development PostgreSQL database named `itinerum_dev` with:
+1. Python dependencies for all API repos can be installed with the following one-liner:
+   ```bash
+   (itapi) $ pip install -r requirements.txt
+   ```
+2. Create the development PostgreSQL database named `itinerum_dev` with:
    ```bash
    $ createdb itinerum_dev
    ```
@@ -20,7 +24,7 @@ It is recommended to create a single shared virtualenv for the Itinerum APIs wit
    ```bash
    $ (itapi) python manage.py db upgrade
    ```
-2. With a database created and environment variables configured, a new migration version must be generated and applied with:
+3. With a database created and environment variables configured, a new migration version must be generated and applied with:
    ```bash
    (itapi) $ python manage.py db migrate
    (itapi) $ python manage.py db upgrade
